@@ -12,6 +12,7 @@ public class Evento {
     String desc;
     LocalDate data;
     LocalTime inicio;
+    String Local;
     int capacidade_max;
     BigDecimal preco;
     List<Venda> vendas;

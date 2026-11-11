@@ -4,7 +4,7 @@ import java.math.BigDecimal;
 
 public class IngressoInteiro extends Ingresso
 {
-    public IngressoInteiro(int id, String nomeParticipante, String cpfParticipante, Evento evento) {
+    public IngressoInteiro(String id, String nomeParticipante, String cpfParticipante, Evento evento) {
         super(id, nomeParticipante, cpfParticipante, evento);
     }
 

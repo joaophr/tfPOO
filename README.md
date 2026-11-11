@@ -48,3 +48,25 @@ target/tfPOO-1.0-SNAPSHOT.jar
 ```bash
 java -jar target/tfPOO-1.0-SNAPSHOT.jar
 ```
+
+## Backend e modelagem
+
+`SistemaEventos` é um serviço Spring compartilhado, com cadastro de eventos, registro
+atômico de vendas e consultas em memória. Pode ser recebido no construtor das telas
+Vaadin por injeção de dependência. As telas existentes foram preservadas: o menu
+atualmente aponta todos os itens para `MainView`, que só mostra o título; ainda
+faltam os formulários e a apresentação das consultas para concluir a demonstração
+pela interface exigida no enunciado.
+
+Os quatro CSV fornecidos estão em `src/main/resources/dados` e são carregados no
+início, inclusive no JAR. `LeitorDadosCsv` adapta o leitor fornecido para recursos
+do classpath. IDs e CPFs são strings para preservar os valores originais.
+O desconto do CSV (20) é convertido para a fração usada pelo modelo (0.20).
+Vendas históricas são validadas na data original; novas vendas consideram também
+a data/hora atual. Depois do registro, a coleção da venda não pode ser modificada.
+
+`Ingresso` e suas quatro subclasses calculam preços e o benefício VIP de forma
+polimórfica. As consultas usam `filter`, `map`, `sorted`, `groupingBy`, `reducing`
+e `summingInt`. `modalidadesMaisVendidas` retorna todas as líderes se houver empate.
+Para consultar justificativas de meia-entrada, use `IngressoMeia.getJustificativa()`.
+O benefício VIP é a entrada 60 minutos antes do horário do evento.

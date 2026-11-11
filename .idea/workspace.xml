@@ -5,18 +5,29 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0b37fed5-9d4c-4be6-9b98-0bf1bf16b26e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/.copilot-plugin" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/codeInsightSettings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/j2kLlmSettings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/eventos.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ingressos.csv" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/modalidades_evento.csv" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/Evento.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/Evento.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/Ingresso.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/Ingresso.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/IngressoInteiro.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/IngressoInteiro.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/IngressoMeia.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/IngressoMeia.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/IngressoPromocional.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/IngressoPromocional.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/IngressoVip.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/IngressoVip.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/Venda.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/Venda.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/LeitorDadosCsv.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/LeitorDadosCsv.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/dados/eventos.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/dados/ingressos.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/dados/modalidades_evento.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/resources/dados/vendas.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/dados/eventos.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/dados/ingressos.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/dados/modalidades_evento.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/dados/vendas.csv" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/projeto/LeitorDadosCsv$EventoCsv.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/projeto/LeitorDadosCsv$EventoCsv.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/projeto/LeitorDadosCsv$IngressoCsv.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/projeto/LeitorDadosCsv$IngressoCsv.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/projeto/LeitorDadosCsv$ModalidadeEventoCsv.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/projeto/LeitorDadosCsv$ModalidadeEventoCsv.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/projeto/LeitorDadosCsv$VendaCsv.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/projeto/LeitorDadosCsv$VendaCsv.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/projeto/LeitorDadosCsv.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/projeto/LeitorDadosCsv.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/surefire-reports/TEST-projeto.AppTest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/target/surefire-reports/TEST-projeto.AppTest.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/surefire-reports/TEST-projeto.SistemaEventosTest.xml" beforeDir="false" afterPath="$PROJECT_DIR$/target/surefire-reports/TEST-projeto.SistemaEventosTest.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/surefire-reports/projeto.AppTest.txt" beforeDir="false" afterPath="$PROJECT_DIR$/target/surefire-reports/projeto.AppTest.txt" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/surefire-reports/projeto.SistemaEventosTest.txt" beforeDir="false" afterPath="$PROJECT_DIR$/target/surefire-reports/projeto.SistemaEventosTest.txt" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -54,23 +65,23 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.6346533217344192" />
-      <entry key="MS500" value="4.327830149423348" />
-      <entry key="S2" value="12.560450822231951" />
-      <entry key="S5" value="20.782664037961045" />
-      <entry key="S10" value="25.53754880456848" />
-      <entry key="S30" value="31.5036037501516" />
-      <entry key="S60" value="44.595973608127615" />
-      <entry key="M2" value="77.38974451837782" />
-      <entry key="M5" value="172.34809002677437" />
-      <entry key="M10" value="287.5110600521928" />
-      <entry key="M15" value="357.95127072969376" />
-      <entry key="M30" value="458.65119287864775" />
-      <entry key="H1" value="525.1359750515437" />
-      <entry key="H2" value="563.5625836467369" />
-      <entry key="H4" value="584.2510680360523" />
-      <entry key="D1" value="602.2989376389222" />
-      <entry key="W1" value="605.4693747701539" />
+      <entry key="MS100" value="1.432278945971949" />
+      <entry key="MS500" value="2.312963924664012" />
+      <entry key="S2" value="6.500111360764818" />
+      <entry key="S5" value="9.599277333129617" />
+      <entry key="S10" value="14.097772211447875" />
+      <entry key="S30" value="31.977778550355943" />
+      <entry key="S60" value="53.47723269729743" />
+      <entry key="M2" value="93.68872130287946" />
+      <entry key="M5" value="212.63877604110516" />
+      <entry key="M10" value="371.5321731005141" />
+      <entry key="M15" value="480.7395055300196" />
+      <entry key="M30" value="653.6309600384627" />
+      <entry key="H1" value="778.3693761067377" />
+      <entry key="H2" value="854.1855296553821" />
+      <entry key="H4" value="896.1079431159488" />
+      <entry key="D1" value="933.301643072584" />
+      <entry key="W1" value="939.8947987784583" />
     </decayedCancelled>
     <decayedSelected>
       <entry key="MS100" value="0.0" />
@@ -92,23 +103,23 @@
       <entry key="W1" value="0.0" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.557263476450418" />
-      <entry key="MS500" value="4.286074418319809" />
-      <entry key="S2" value="12.530446147687565" />
-      <entry key="S5" value="20.762935381320766" />
-      <entry key="S10" value="25.525458248588354" />
-      <entry key="S30" value="31.498649118567506" />
-      <entry key="S60" value="44.5924298044038" />
-      <entry key="M2" value="77.38633288392711" />
-      <entry key="M5" value="172.34415121709654" />
-      <entry key="M10" value="287.507327359881" />
-      <entry key="M15" value="357.94804685720123" />
-      <entry key="M30" value="458.6490531055518" />
-      <entry key="H1" value="525.1347309981959" />
-      <entry key="H2" value="563.5619113613608" />
-      <entry key="H4" value="584.2507183781619" />
-      <entry key="D1" value="602.298877399054" />
-      <entry key="W1" value="605.4693661152024" />
+      <entry key="MS100" value="1.3673076526725858" />
+      <entry key="MS500" value="2.2920745368100963" />
+      <entry key="S2" value="6.485347227202395" />
+      <entry key="S5" value="9.590569656994942" />
+      <entry key="S10" value="14.091539095517744" />
+      <entry key="S30" value="31.973232928316193" />
+      <entry key="S60" value="53.4734000201914" />
+      <entry key="M2" value="93.68531764288099" />
+      <entry key="M5" value="212.635356654445" />
+      <entry key="M10" value="371.5286838790665" />
+      <entry key="M15" value="480.7362613711198" />
+      <entry key="M30" value="653.628568067339" />
+      <entry key="H1" value="778.3678926325699" />
+      <entry key="H2" value="854.18469924475" />
+      <entry key="H4" value="896.1075032286893" />
+      <entry key="D1" value="933.3015660941142" />
+      <entry key="W1" value="939.8947876885638" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -144,6 +155,11 @@
     &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
 }</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
   <component name="RunManager">
     <configuration name="App" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />

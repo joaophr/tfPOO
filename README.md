@@ -58,9 +58,10 @@ atualmente aponta todos os itens para `MainView`, que só mostra o título; aind
 faltam os formulários e a apresentação das consultas para concluir a demonstração
 pela interface exigida no enunciado.
 
-Os quatro CSV fornecidos estão em `src/main/resources/dados` e são carregados no
-início, inclusive no JAR. `LeitorDadosCsv` adapta o leitor fornecido para recursos
-do classpath. IDs e CPFs são strings para preservar os valores originais.
+Os quatro CSV fornecidos estão na raiz de `tfPOO` e são carregados ao instanciar
+`SistemaEventos`. `LeitorDadosCsv` lê os arquivos do sistema de arquivos, relativos
+ao diretório de execução. Execute os comandos Maven e o JAR a partir da pasta
+`tfPOO`, mantendo os quatro CSV nessa pasta. IDs e CPFs são strings para preservar os valores originais.
 O desconto do CSV (20) é convertido para a fração usada pelo modelo (0.20).
 Vendas históricas são validadas na data original; novas vendas consideram também
 a data/hora atual. Depois do registro, a coleção da venda não pode ser modificada.

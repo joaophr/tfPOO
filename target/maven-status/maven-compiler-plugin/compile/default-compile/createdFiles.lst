@@ -1,2 +1,8 @@
-hessel/App.class
-hessel/MainView.class
+projeto/IngressoPromocional.class
+projeto/IngressoMeia.class
+projeto/Evento.class
+projeto/IngressoInteiro.class
+projeto/Ingresso.class
+projeto/Venda.class
+projeto/classesFront/MainLayout.class
+projeto/IngressoVip.class

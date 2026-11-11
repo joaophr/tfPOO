@@ -1,0 +1,13 @@
+<changelist name="Changes" date="1793879507201" recycled="false">
+  <option name="PATH" value="$PROJECT_DIR$/.idea/shelf/Changes/shelved.patch" />
+  <option name="DESCRIPTION" value="Changes" />
+  <binary>
+    <option name="BEFORE_PATH" value="target/classes/hessel/App.class" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="target/test-classes/hessel/AppTest.class" />
+  </binary>
+  <binary>
+    <option name="BEFORE_PATH" value="target/classes/hessel/MainView.class" />
+  </binary>
+</changelist>

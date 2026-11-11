@@ -18,15 +18,6 @@ public class MainView extends VerticalLayout {
         H1 titulo = new H1("tfPOO");
         titulo.addClassName(LumoUtility.Margin.NONE);
 
-        Button botao = new Button(
-            "Clique aqui",
-            evento -> Notification.show(
-                "Olá, mundo!",
-                3000,
-                Notification.Position.TOP_CENTER
-            )
-        );
-
-        add(titulo, botao);
+        add(titulo);
     }
 }

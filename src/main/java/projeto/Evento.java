@@ -6,7 +6,7 @@ import java.time.LocalTime;
 
 public class Evento {
 
-    private int id;
+    private final String id;
     private String titulo;
     private String descricao;
     private LocalDate data;
@@ -19,10 +19,20 @@ public class Evento {
     private BigDecimal percentualDescontoPromocional; // Ex: 0.20 para 20%
     private int limiteIngressosPromocionais;
 
-    public Evento(int id, String titulo, String descricao, LocalDate data,
+    public Evento(String id, String titulo, String descricao, LocalDate data,
                   LocalTime horarioInicio, String local, int capacidadeMaxima,
                   BigDecimal precoBase, BigDecimal percentualDescontoPromocional,
                   int limiteIngressosPromocionais) {
+        if (id == null || id.isBlank() || titulo == null || titulo.isBlank()
+                || descricao == null || data == null || horarioInicio == null
+                || local == null || local.isBlank() || capacidadeMaxima <= 0
+                || precoBase == null || precoBase.signum() < 0
+                || percentualDescontoPromocional == null
+                || percentualDescontoPromocional.signum() < 0
+                || percentualDescontoPromocional.compareTo(BigDecimal.ONE) > 0
+                || limiteIngressosPromocionais < 0 || limiteIngressosPromocionais > capacidadeMaxima) {
+            throw new IllegalArgumentException("Dados do evento inválidos.");
+        }
         this.id = id;
         this.titulo = titulo;
         this.descricao = descricao;
@@ -37,7 +47,7 @@ public class Evento {
 
     // --- Getters e Setters ---
 
-    public int getId() {
+    public String getId() {
         return id;
     }
 
@@ -78,6 +88,6 @@ public class Evento {
     }
 
     public boolean isPassado() {
-        return this.data.isBefore(LocalDate.now());
+        return data.atTime(horarioInicio).isBefore(java.time.LocalDateTime.now());
     }
 }

@@ -5,7 +5,7 @@ import java.math.BigDecimal;
 public class IngressoVip extends Ingresso
 {
 
-    public IngressoVip(int id, String nomeParticipante, String cpfParticipante, Evento evento) {
+    public IngressoVip(String id, String nomeParticipante, String cpfParticipante, Evento evento) {
         super(id, nomeParticipante, cpfParticipante, evento);
     }
 

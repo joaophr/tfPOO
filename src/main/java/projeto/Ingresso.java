@@ -3,12 +3,16 @@ package projeto;
 import java.math.BigDecimal;
 
 public abstract class Ingresso {
-    private int id;
+    private final String id;
     private String nomeParticipante;
     private String cpfParticipante;
     private Evento evento;
 
-    public Ingresso(int id, String nomeParticipante, String cpfParticipante, Evento evento) {
+    public Ingresso(String id, String nomeParticipante, String cpfParticipante, Evento evento) {
+        if (id == null || id.isBlank() || nomeParticipante == null || nomeParticipante.isBlank()
+                || cpfParticipante == null || !cpfParticipante.matches("[0-9]{11}") || evento == null) {
+            throw new IllegalArgumentException("Informe ID, nome, CPF com 11 dígitos e evento do ingresso.");
+        }
         this.id = id;
         this.nomeParticipante = nomeParticipante;
         this.cpfParticipante = cpfParticipante;
@@ -17,7 +21,7 @@ public abstract class Ingresso {
 
     // --- Getters que faltavam ---
 
-    public int getId() {
+    public String getId() {
         return id;
     }
 

@@ -4,7 +4,7 @@ import java.math.BigDecimal;
 
 public class IngressoPromocional extends Ingresso
 {
-    public IngressoPromocional (int id, String nome, String cpf, Evento evento)
+    public IngressoPromocional (String id, String nome, String cpf, Evento evento)
     {
         super(id, nome, cpf, evento);
     }

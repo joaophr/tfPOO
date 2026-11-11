@@ -5,26 +5,26 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0b37fed5-9d4c-4be6-9b98-0bf1bf16b26e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/projeto/classesFront/MainLayout.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.copilot-plugin" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.copilot-plugin" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/codeInsightSettings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/j2kLlmSettings.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/frontend/generated/jar-resources/index.d.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/frontend/generated/jar-resources/index.d.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/MainView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/MainView.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/META-INF/VAADIN/config/flow-build-info.json" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/META-INF/VAADIN/config/flow-build-info.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/hessel/App.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/hessel/MainView.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/tab.launch" beforeDir="false" afterPath="$PROJECT_DIR$/target/tab.launch" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/test-classes/hessel/AppTest.class" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/vaadin-dev-server-settings.json" beforeDir="false" afterPath="$PROJECT_DIR$/target/vaadin-dev-server-settings.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/Evento.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/Evento.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/Ingresso.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/Ingresso.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/IngressoInteiro.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/IngressoInteiro.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/IngressoMeia.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/IngressoMeia.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/IngressoPromocional.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/IngressoPromocional.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/IngressoVip.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/IngressoVip.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/Venda.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/Venda.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="164" />
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -48,6 +48,69 @@
     &quot;accountId&quot;: &quot;e9122325-8b4d-426a-8aea-5a0fb0145458&quot;
   }
 }</component>
+  <component name="McpProjectServerCommands">
+    <commands />
+    <urls />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.6346533217344192" />
+      <entry key="MS500" value="4.327830149423348" />
+      <entry key="S2" value="12.560450822231951" />
+      <entry key="S5" value="20.782664037961045" />
+      <entry key="S10" value="25.53754880456848" />
+      <entry key="S30" value="31.5036037501516" />
+      <entry key="S60" value="44.595973608127615" />
+      <entry key="M2" value="77.38974451837782" />
+      <entry key="M5" value="172.34809002677437" />
+      <entry key="M10" value="287.5110600521928" />
+      <entry key="M15" value="357.95127072969376" />
+      <entry key="M30" value="458.65119287864775" />
+      <entry key="H1" value="525.1359750515437" />
+      <entry key="H2" value="563.5625836467369" />
+      <entry key="H4" value="584.2510680360523" />
+      <entry key="D1" value="602.2989376389222" />
+      <entry key="W1" value="605.4693747701539" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="0.0" />
+      <entry key="M10" value="0.0" />
+      <entry key="M15" value="0.0" />
+      <entry key="M30" value="0.0" />
+      <entry key="H1" value="0.0" />
+      <entry key="H2" value="0.0" />
+      <entry key="H4" value="0.0" />
+      <entry key="D1" value="0.0" />
+      <entry key="W1" value="0.0" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="1.557263476450418" />
+      <entry key="MS500" value="4.286074418319809" />
+      <entry key="S2" value="12.530446147687565" />
+      <entry key="S5" value="20.762935381320766" />
+      <entry key="S10" value="25.525458248588354" />
+      <entry key="S30" value="31.498649118567506" />
+      <entry key="S60" value="44.5924298044038" />
+      <entry key="M2" value="77.38633288392711" />
+      <entry key="M5" value="172.34415121709654" />
+      <entry key="M10" value="287.507327359881" />
+      <entry key="M15" value="357.94804685720123" />
+      <entry key="M30" value="458.6490531055518" />
+      <entry key="H1" value="525.1347309981959" />
+      <entry key="H2" value="563.5619113613608" />
+      <entry key="H4" value="584.2507183781619" />
+      <entry key="D1" value="602.298877399054" />
+      <entry key="W1" value="605.4693661152024" />
+    </decayedShown>
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 8
 }</component>
@@ -56,29 +119,31 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "junie.onboarding.icon.badge.shown": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/hessel/Downloads/Arquivos Notebook-20260709T042601Z-3-001/Arquivos Notebook/Dev/POO/tfPOO",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;SHARE_PROJECT_CONFIGURATION_FILES&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/hessel/Downloads/Arquivos Notebook-20260709T042601Z-3-001/Arquivos Notebook/Dev/POO/tfPOO&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;org.jetbrains.plugins.github.ui.GithubSettingsConfigurable&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration name="App" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />

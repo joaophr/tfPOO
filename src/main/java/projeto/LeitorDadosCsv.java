@@ -3,8 +3,7 @@ package projeto;
 import java.io.IOException;
 import java.math.BigDecimal;
 import java.nio.charset.StandardCharsets;
-import java.io.BufferedReader;
-import java.io.InputStreamReader;
+import java.nio.file.Files;
 import java.nio.file.Path;
 import java.time.LocalDate;
 import java.time.LocalDateTime;
@@ -34,12 +33,7 @@ public final class LeitorDadosCsv {
                              String justificativa) { }
 
     private static List<String[]> lerLinhas(Path arquivo, int colunas) throws IOException {
-        var recurso = LeitorDadosCsv.class.getResourceAsStream("/dados/" + arquivo.getFileName());
-        if (recurso == null) {
-            throw new IOException("CSV não encontrado: " + arquivo);
-        }
-        try (var leitor = new BufferedReader(new InputStreamReader(recurso, StandardCharsets.UTF_8));
-             var linhas = leitor.lines()) {
+        try (var linhas = Files.lines(arquivo, StandardCharsets.UTF_8)) {
             return linhas.skip(1)
                     .filter(linha -> !linha.isBlank())
                     .map(linha -> linha.split(";", -1))

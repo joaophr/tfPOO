@@ -98,7 +98,7 @@ public class SistemaEventos {
     }
 
     public int disponibilidade(Evento evento) {
-        return evento.getCapacidadeMaxima() - quantidadeVendida(evento);
+        return evento.getCapacidadeMaxima() - quantidadeVendida(evento); // TODO verificação se negativo
     }
 
     public int disponibilidadePromocional(Evento evento) {

@@ -1,8 +1,9 @@
 projeto/IngressoPromocional.class
-projeto/IngressoMeia.class
 projeto/Evento.class
-projeto/IngressoInteiro.class
 projeto/Ingresso.class
 projeto/Venda.class
 projeto/classesFront/MainLayout.class
+projeto/IngressoMeia.class
+projeto/classesFront/Eventos.class
+projeto/IngressoInteiro.class
 projeto/IngressoVip.class

@@ -9,7 +9,6 @@ import com.vaadin.flow.theme.lumo.LumoUtility;
 
 @Route("")
 public class MainView extends VerticalLayout {
-
     public MainView() {
         setSizeFull();
         setAlignItems(Alignment.CENTER);

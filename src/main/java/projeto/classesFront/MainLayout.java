@@ -28,10 +28,10 @@ public class MainLayout extends AppLayout {
 
     private SideNav getSideNav() {
         SideNav nav = new SideNav();
-        nav.addItem(new SideNavItem("Eventos", MainView.class));
+        nav.addItem(new SideNavItem("Eventos", Eventos.class));
+        nav.addItem(new SideNavItem("Vendas", MainView.class));
         nav.addItem(new SideNavItem("Novo Evento", MainView.class));
         nav.addItem(new SideNavItem("Nova Venda", MainView.class));
-        nav.addItem(new SideNavItem("Vendas", MainView.class));
         nav.addItem(new SideNavItem("Relatório", MainView.class));
         return nav;
     }

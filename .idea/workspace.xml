@@ -5,16 +5,20 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0b37fed5-9d4c-4be6-9b98-0bf1bf16b26e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/src/main/java/projeto/classesFront/Eventos.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/projeto/classesFront/Vendas.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/MainView.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/MainView.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/frontend/generated/jar-resources/index.d.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/frontend/generated/jar-resources/index.d.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/frontend/generated/vaadin.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/frontend/generated/vaadin.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/main/java/projeto/classesFront/MainLayout.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/classesFront/MainLayout.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/target/classes/projeto/MainView.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/projeto/MainView.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/classesFront/NovaVendaTela.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/classesFront/NovaVendaTela.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/classesFront/NovoEventoTela.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/classesFront/NovoEventoTela.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/classesFront/Relatorio.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/classesFront/Relatorio.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/classesFront/Vendas.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/classesFront/Vendas.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/classes/projeto/classesFront/MainLayout.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/projeto/classesFront/MainLayout.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/createdFiles.lst" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/tab.launch" beforeDir="false" afterPath="$PROJECT_DIR$/target/tab.launch" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/test-classes/projeto/AppTest.class" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -51,29 +55,29 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "codeWithMe.voiceChat.enabledByDefault": "false",
-    "com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1": "true",
-    "git-widget-placeholder": "main",
-    "junie.onboarding.icon.badge.shown": "true",
-    "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "/home/hessel/Downloads/Arquivos Notebook-20260709T042601Z-3-001/Arquivos Notebook/Dev/POO/tfPOO",
-    "node.js.detected.package.eslint": "true",
-    "node.js.detected.package.jshint": "true",
-    "node.js.detected.package.tslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.jshint": "",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable",
-    "to.speed.mode.migration.done": "true"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;codeWithMe.voiceChat.enabledByDefault&quot;: &quot;false&quot;,
+    &quot;com.intellij.ml.llm.matterhorn.ej.ui.settings.DefaultModelSelectionForGA.v1&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;junie.onboarding.icon.badge.shown&quot;: &quot;true&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/hessel/Downloads/Arquivos Notebook-20260709T042601Z-3-001/Arquivos Notebook/Dev/POO/tfPOO&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;project.propCompiler&quot;,
+    &quot;to.speed.mode.migration.done&quot;: &quot;true&quot;
   }
-}]]></component>
+}</component>
   <component name="RunManager">
     <configuration name="App" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <option name="FRAME_DEACTIVATION_UPDATE_POLICY" value="UpdateClassesAndResources" />

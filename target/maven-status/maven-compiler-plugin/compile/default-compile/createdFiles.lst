@@ -1,9 +1,15 @@
 projeto/IngressoPromocional.class
+projeto/classesFront/Relatorio.class
+projeto/classesFront/NovoEventoTela.class
 projeto/Evento.class
+projeto/App.class
 projeto/Ingresso.class
 projeto/Venda.class
 projeto/classesFront/MainLayout.class
+projeto/classesFront/Vendas.class
+projeto/MainView.class
 projeto/IngressoMeia.class
 projeto/classesFront/Eventos.class
 projeto/IngressoInteiro.class
+projeto/classesFront/NovaVendaTela.class
 projeto/IngressoVip.class

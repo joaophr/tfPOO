@@ -10,6 +10,7 @@ import java.util.*;
 import java.util.stream.Collectors;
 
 
+
 public class SistemaEventos {
     private final Map<String, Evento> eventos = new LinkedHashMap<>();
     private final Map<String, Venda> vendas = new LinkedHashMap<>();
@@ -33,6 +34,16 @@ public class SistemaEventos {
 
     public List<Evento> listarEventos() {
         return List.copyOf(eventos.values());
+    }
+
+    public List<Venda> listarVendas() {
+        return List.copyOf(vendas.values());
+    }
+
+    public Venda buscarVenda(String id) {
+        Venda venda = vendas.get(id);
+        if (venda == null) throw new IllegalArgumentException("Venda não encontrada: " + id);
+        return venda;
     }
 
     public List<Venda> listarVendas(Evento evento) {
@@ -98,7 +109,7 @@ public class SistemaEventos {
     }
 
     public int disponibilidade(Evento evento) {
-        return evento.getCapacidadeMaxima() - quantidadeVendida(evento); // TODO verificação se negativo
+        return evento.getCapacidadeMaxima() - quantidadeVendida(evento);
     }
 
     public int disponibilidadePromocional(Evento evento) {

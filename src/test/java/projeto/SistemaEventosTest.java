@@ -91,4 +91,52 @@ class SistemaEventosTest {
         passado.adicionarIngresso(new IngressoInteiro("novo", "A", "00000000001", passado.getEvento()));
         assertThrows(IllegalArgumentException.class, () -> sistema.registrarVenda(passado));
     }
+    @Test
+    void consultaVendasSemExporColecaoMutavel() {
+        var sistema = new SistemaEventos();
+        var evento = evento("consulta", 2, 0);
+        sistema.cadastrarEvento(evento);
+        var venda = venda(evento, "consulta-venda");
+        venda.adicionarIngresso(new IngressoInteiro("consulta-ingresso", "A", "00000000001", evento));
+        sistema.registrarVenda(venda);
+
+        assertSame(venda, sistema.buscarVenda("consulta-venda"));
+        assertTrue(sistema.listarVendas().contains(venda));
+        assertEquals(java.util.List.of(venda), sistema.listarVendas(evento));
+        assertThrows(UnsupportedOperationException.class, () -> sistema.listarVendas().clear());
+        assertThrows(IllegalArgumentException.class, () -> sistema.buscarVenda("inexistente"));
+    }
+
+    @Test
+    void consultaRelatoriosFiltrosERanking() {
+        var sistema = new SistemaEventos();
+        var evento = evento("relatorio", 1000, 2);
+        sistema.cadastrarEvento(evento);
+        var venda = venda(evento, "relatorio-venda");
+        venda.adicionarIngresso(new IngressoInteiro("relatorio-a", "A", "00000000001", evento));
+        venda.adicionarIngresso(new IngressoVip("relatorio-b", "B", "00000000002", evento));
+        sistema.registrarVenda(venda);
+
+        assertEquals(0, new BigDecimal("250").compareTo(sistema.arrecadacao(evento)));
+        assertEquals(0.2, sistema.ocupacao(evento), 0.00001);
+        assertEquals(0, new BigDecimal("100").compareTo(sistema.arrecadacaoPorModalidade(evento).get("Inteiro")));
+        assertEquals(0, new BigDecimal("150").compareTo(sistema.arrecadacaoPorModalidade(evento).get("Vip")));
+        assertEquals(java.util.List.of("Inteiro", "Vip"), sistema.modalidadesMaisVendidas(evento));
+        assertTrue(sistema.filtrarEventos(evento.getData(), evento.getData(), "local").contains(evento));
+        assertFalse(sistema.filtrarEventos(null, null, "Outro local").contains(evento));
+        assertThrows(IllegalArgumentException.class,
+                () -> sistema.filtrarEventos(evento.getData().plusDays(1), evento.getData(), null));
+        var ranking = sistema.rankingEventos();
+        for (int i = 1; i < ranking.size(); i++) {
+            assertTrue(sistema.quantidadeVendida(ranking.get(i - 1)) >= sistema.quantidadeVendida(ranking.get(i)));
+        }
+        var futuros = sistema.eventosFuturos();
+        assertTrue(futuros.contains(evento));
+        assertTrue(futuros.stream().noneMatch(Evento::isPassado));
+        assertTrue(sistema.eventosPassados().stream().allMatch(Evento::isPassado));
+        for (int i = 1; i < futuros.size(); i++) {
+            assertFalse(futuros.get(i - 1).getData().atTime(futuros.get(i - 1).getHorarioInicio())
+                    .isAfter(futuros.get(i).getData().atTime(futuros.get(i).getHorarioInicio())));
+        }
+    }
 }

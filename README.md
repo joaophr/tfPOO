@@ -51,12 +51,14 @@ java -jar target/tfPOO-1.0-SNAPSHOT.jar
 
 ## Backend e modelagem
 
-`SistemaEventos` é um serviço Spring compartilhado, com cadastro de eventos, registro
-atômico de vendas e consultas em memória. Pode ser recebido no construtor das telas
-Vaadin por injeção de dependência. As telas existentes foram preservadas: o menu
-atualmente aponta todos os itens para `MainView`, que só mostra o título; ainda
-faltam os formulários e a apresentação das consultas para concluir a demonstração
-pela interface exigida no enunciado.
+`SistemaEventos` é uma classe Java com cadastro de eventos, registro atômico de
+vendas e consultas em memória. Crie uma instância com `new SistemaEventos()` e
+compartilhe essa mesma instância entre as telas para manter os dados consistentes. O menu já aponta para as respectivas telas, que atualmente exibem apenas títulos.
+Ainda faltam os formulários e a apresentação das consultas para concluir a
+demonstração pela interface exigida no enunciado.
+Use `listarVendas()` para consultar todas as vendas, `listarVendas(evento)` para
+filtrar por evento e `buscarVenda(id)` para acessar uma venda e seus ingressos.
+As listas retornadas não permitem alteração.
 
 Os quatro CSV fornecidos estão na raiz de `tfPOO` e são carregados ao instanciar
 `SistemaEventos`. `LeitorDadosCsv` lê os arquivos do sistema de arquivos, relativos

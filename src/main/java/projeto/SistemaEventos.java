@@ -13,8 +13,8 @@ import java.util.stream.Collectors;
 
 @Service
 public class SistemaEventos {
-    private final Map<String, Evento> eventos = new LinkedHashMap<>();
-    private final Map<String, Venda> vendas = new LinkedHashMap<>();
+    private Map<String, Evento> eventos = new LinkedHashMap<>();
+    private Map<String, Venda> vendas = new LinkedHashMap<>();
 
     public SistemaEventos() {
         carregarDados();
@@ -89,14 +89,14 @@ public class SistemaEventos {
         if (ingressoInvalido || idsRepetidos || cpfsRepetidos) {
             throw new IllegalArgumentException("Ingresso de outro evento, ID ou CPF repetido.");
         }
-
-        // Só modifica o estado depois de validar a venda inteira.
+        
         venda.marcarRegistrada();
         vendas.put(venda.getId(), venda);
+        evento.adicionarVendidos(ingressos.size());
     }
 
     public int quantidadeVendida(Evento evento) {
-        return listarIngressos(evento).size();
+        return evento.getVendidos();
     }
 
     public int disponibilidade(Evento evento) {

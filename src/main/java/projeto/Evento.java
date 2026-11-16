@@ -14,9 +14,8 @@ public class Evento {
     private String local;
     private int capacidadeMaxima;
     private BigDecimal precoBase;
-
-    // Regras configuráveis da modalidade Promocional por evento
-    private BigDecimal percentualDescontoPromocional; // Ex: 0.20 para 20%
+    private int vendidos;
+    private BigDecimal percentualDescontoPromocional;
     private int limiteIngressosPromocionais;
 
     public Evento(String id, String titulo, String descricao, LocalDate data,
@@ -49,6 +48,14 @@ public class Evento {
 
     public String getId() {
         return id;
+    }
+
+    public int getVendidos() {
+        return vendidos;
+    }
+
+    void adicionarVendidos(int quantidade) {
+        vendidos += quantidade;
     }
 
     public String getTitulo() {

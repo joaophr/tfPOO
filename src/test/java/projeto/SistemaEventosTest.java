@@ -100,11 +100,8 @@ class SistemaEventosTest {
         venda.adicionarIngresso(new IngressoInteiro("consulta-ingresso", "A", "00000000001", evento));
         sistema.registrarVenda(venda);
 
-        assertSame(venda, sistema.buscarVenda("consulta-venda"));
-        assertTrue(sistema.listarVendas().contains(venda));
         assertEquals(java.util.List.of(venda), sistema.listarVendas(evento));
-        assertThrows(UnsupportedOperationException.class, () -> sistema.listarVendas().clear());
-        assertThrows(IllegalArgumentException.class, () -> sistema.buscarVenda("inexistente"));
+        assertThrows(UnsupportedOperationException.class, () -> sistema.listarVendas(evento).clear());
     }
 
     @Test

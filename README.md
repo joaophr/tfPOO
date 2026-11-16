@@ -56,8 +56,8 @@ vendas e consultas em memória. Crie uma instância com `new SistemaEventos()` e
 compartilhe essa mesma instância entre as telas para manter os dados consistentes. O menu já aponta para as respectivas telas, que atualmente exibem apenas títulos.
 Ainda faltam os formulários e a apresentação das consultas para concluir a
 demonstração pela interface exigida no enunciado.
-Use `listarVendas()` para consultar todas as vendas, `listarVendas(evento)` para
-filtrar por evento e `buscarVenda(id)` para acessar uma venda e seus ingressos.
+Use `listarVendas(evento)` para consultar as vendas de um evento e
+`venda.getIngressos()` para acessar seus ingressos individuais.
 As listas retornadas não permitem alteração.
 
 Os quatro CSV fornecidos estão na raiz de `tfPOO` e são carregados ao instanciar

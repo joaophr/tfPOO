@@ -2,8 +2,8 @@ package projeto;
 
 import java.math.BigDecimal;
 import java.time.LocalDateTime;
-import java.util.ArrayList;
 import java.util.Collections;
+import java.util.LinkedList;
 import java.util.List;
 
 public class Venda {
@@ -25,7 +25,7 @@ public class Venda {
         this.nomeComprador = nomeComprador;
         this.dataHora = dataHora;
         this.evento = evento;
-        this.ingressos = new ArrayList<>();
+        this.ingressos = new LinkedList<>();
     }
 
     // --- Métodos Principais de Regra de Negócio ---

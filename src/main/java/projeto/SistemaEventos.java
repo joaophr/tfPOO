@@ -1,5 +1,7 @@
 package projeto;
 
+import org.springframework.stereotype.Service;
+
 import java.io.IOException;
 import java.io.UncheckedIOException;
 import java.math.BigDecimal;
@@ -9,7 +11,7 @@ import java.time.LocalDateTime;
 import java.util.*;
 import java.util.stream.Collectors;
 
-
+@Service
 public class SistemaEventos {
     private final Map<String, Evento> eventos = new LinkedHashMap<>();
     private final Map<String, Venda> vendas = new LinkedHashMap<>();

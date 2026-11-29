@@ -37,6 +37,16 @@ public class SistemaEventos {
         return List.copyOf(eventos.values());
     }
 
+    public List<Venda> listarVendas() {
+        return List.copyOf(vendas.values());
+    }
+
+    public Venda buscarVenda(String id) {
+        Venda venda = vendas.get(id);
+        if (venda == null) throw new IllegalArgumentException("Venda não encontrada: " + id);
+        return venda;
+    }
+
     public List<Venda> listarVendas(Evento evento) {
         return vendas.values().stream()
                 .filter(venda -> venda.getEvento() == evento)

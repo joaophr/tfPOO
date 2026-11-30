@@ -5,19 +5,13 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="0b37fed5-9d4c-4be6-9b98-0bf1bf16b26e" name="Changes" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/.copilot-plugin" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_04_11_2026_11_01_[Changes]/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_04_11_2026_11_01__Changes_.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_11_11_2026_08_14_[Changes]/shelved.patch" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/shelf/Uncommitted_changes_before_Update_at_11_11_2026_08_14__Changes_.xml" beforeDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/.copilot-plugin" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/frontend/generated/vaadin.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/frontend/generated/vaadin.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/SistemaEventos.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/SistemaEventos.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/classesFront/Eventos.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/classesFront/Eventos.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/classesFront/NovaVendaTela.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/classesFront/NovaVendaTela.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/classesFront/NovoEventoTela.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/classesFront/NovoEventoTela.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/classesFront/Relatorio.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/classesFront/Relatorio.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/projeto/classesFront/Vendas.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/projeto/classesFront/Vendas.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/frontend/generated/jar-resources/index.d.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/frontend/generated/jar-resources/index.d.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/META-INF/VAADIN/config/flow-build-info.json" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/META-INF/VAADIN/config/flow-build-info.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/classes/projeto/SistemaEventos.class" beforeDir="false" afterPath="$PROJECT_DIR$/target/classes/projeto/SistemaEventos.class" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/createdFiles.lst" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/compile/default-compile/inputFiles.lst" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" beforeDir="false" afterPath="$PROJECT_DIR$/target/maven-status/maven-compiler-plugin/testCompile/default-testCompile/inputFiles.lst" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/target/tab.launch" beforeDir="false" afterPath="$PROJECT_DIR$/target/tab.launch" afterDir="false" />
@@ -59,61 +53,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.5845004138800967" />
-      <entry key="MS500" value="3.1883001064299554" />
-      <entry key="S2" value="4.911699930027654" />
-      <entry key="S5" value="5.544232734207407" />
-      <entry key="S10" value="6.274713451757987" />
-      <entry key="S30" value="12.464140669023799" />
-      <entry key="S60" value="21.60723076630657" />
-      <entry key="M2" value="36.76608703338947" />
-      <entry key="M5" value="110.22236786511858" />
-      <entry key="M10" value="257.3977413727414" />
-      <entry key="M15" value="377.50316850493834" />
-      <entry key="M30" value="589.7989972190746" />
-      <entry key="H1" value="756.5204128810806" />
-      <entry key="H2" value="862.5840380781732" />
-      <entry key="H4" value="922.6383789384522" />
-      <entry key="D1" value="976.71590408697" />
-      <entry key="W1" value="986.3781224651048" />
+      <entry key="MS100" value="2.485744815194205" />
+      <entry key="MS500" value="6.807023727428833" />
+      <entry key="S2" value="16.840934092356875" />
+      <entry key="S5" value="23.694751544452433" />
+      <entry key="S10" value="27.531099582485787" />
+      <entry key="S30" value="48.55963644046075" />
+      <entry key="S60" value="81.03956910367467" />
+      <entry key="M2" value="119.11436134194572" />
+      <entry key="M5" value="164.29373772449338" />
+      <entry key="M10" value="190.3444923150719" />
+      <entry key="M15" value="212.8269215552996" />
+      <entry key="M30" value="328.7393842196884" />
+      <entry key="H1" value="568.7807382008374" />
+      <entry key="H2" value="831.755321238216" />
+      <entry key="H4" value="1029.6725863234353" />
+      <entry key="D1" value="1242.9687521387111" />
+      <entry key="W1" value="1284.8529232900416" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="3.9391236993630077E-113" />
-      <entry key="MS500" value="3.3043034499490875E-23" />
-      <entry key="S2" value="2.397562741321234E-6" />
-      <entry key="S5" value="0.005648173025569329" />
-      <entry key="S10" value="0.07515432805613612" />
-      <entry key="S30" value="0.4220053907507052" />
-      <entry key="S60" value="0.6496194199303968" />
-      <entry key="M2" value="0.8059897145313931" />
-      <entry key="M5" value="0.9173431025480759" />
-      <entry key="M10" value="0.9577802997285315" />
-      <entry key="M15" value="0.9716516666858176" />
-      <entry key="M30" value="0.9857239302592881" />
-      <entry key="H1" value="0.9928363058728704" />
-      <entry key="H2" value="0.9964117150419652" />
-      <entry key="H4" value="0.9982042451532477" />
-      <entry key="D1" value="0.9997004833395122" />
-      <entry key="W1" value="0.999957206412163" />
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="6.008054913589433E-274" />
+      <entry key="S10" value="2.4511333936751425E-137" />
+      <entry key="S30" value="2.9048406644725386E-46" />
+      <entry key="S60" value="1.704359312020952E-23" />
+      <entry key="M2" value="4.1283886832769946E-12" />
+      <entry key="M5" value="2.7945522338237327E-5" />
+      <entry key="M10" value="0.005286352460651624" />
+      <entry key="M15" value="0.030346183329567986" />
+      <entry key="M30" value="0.17420155949235372" />
+      <entry key="H1" value="0.4173746033150002" />
+      <entry key="H2" value="0.6460453570106354" />
+      <entry key="H4" value="0.8037694675780054" />
+      <entry key="D1" value="0.9642476389686309" />
+      <entry key="W1" value="0.9948124832416724" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="1.5375468604211626" />
-      <entry key="MS500" value="3.1632020972707364" />
-      <entry key="S2" value="4.901592110011574" />
-      <entry key="S5" value="5.544212053404178" />
-      <entry key="S10" value="6.339316020048041" />
-      <entry key="S30" value="12.86822831782504" />
-      <entry key="S60" value="22.24250329309068" />
-      <entry key="M2" value="37.56266146622018" />
-      <entry key="M5" value="111.13427077367808" />
-      <entry key="M10" value="258.35123939148144" />
-      <entry key="M15" value="378.47103161160015" />
-      <entry key="M30" value="590.7819457506035" />
-      <entry key="H1" value="757.5115000620054" />
-      <entry key="H2" value="863.5794579025063" />
-      <entry key="H4" value="923.6360536999043" />
-      <entry key="D1" value="977.7155112607336" />
-      <entry key="W1" value="987.3780662119815" />
+      <entry key="MS100" value="2.3098519073834045" />
+      <entry key="MS500" value="6.705832536249657" />
+      <entry key="S2" value="16.777339770360744" />
+      <entry key="S5" value="23.658826402358475" />
+      <entry key="S10" value="27.510155620452625" />
+      <entry key="S30" value="48.546149741968875" />
+      <entry key="S60" value="81.02734103527737" />
+      <entry key="M2" value="119.10488855978545" />
+      <entry key="M5" value="164.28833795729838" />
+      <entry key="M10" value="190.34657649321184" />
+      <entry key="M15" value="212.8548431658573" />
+      <entry key="M30" value="328.91169083700055" />
+      <entry key="H1" value="569.1965058290382" />
+      <entry key="H2" value="832.4002129335423" />
+      <entry key="H4" value="1030.475649028241" />
+      <entry key="D1" value="1243.9328588345356" />
+      <entry key="W1" value="1285.8477149917424" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
